@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "306123452915",
+    "project_id": "fitnessbooster2-551d3",
+    "storage_bucket": "fitnessbooster2-551d3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:306123452915:android:70a32e69a8dbb816cd2286",
+        "android_client_info": {
+          "package_name": "com.example.fitnessbooster"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCuz-jemnOUj_Zac1KsUxq5uhfVvgrhaCU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
